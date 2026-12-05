@@ -44,7 +44,8 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## OUTPUT
 [Ex. 1.1. Design and Draft the given 2D Sketches in modelling software.pdf](https://github.com/user-attachments/files/35007147/Ex.1.1.Design.and.Draft.the.given.2D.Sketches.in.modelling.software.pdf)
-<img width="946" height="590" alt="image" src="https://github.com/user-attachments/assets/1bd6d4c3-3b4a-4784-9299-f0dbfca11587" />
+<img width="857" height="615" alt="Screenshot 2026-12-05 210741" src="https://github.com/user-attachments/assets/0baeca6f-b807-4b0c-8538-f5b8dc8471ca" />
+
 
 
 ## RESULT
